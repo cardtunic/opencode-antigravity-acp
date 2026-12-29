@@ -1,0 +1,28 @@
+{
+  "name": "opencode-antigravity-acp",
+  "version": "0.1.0",
+  "description": "ToS-safe OpenCode v2 plugin for Google Antigravity via the official Antigravity ACP agent (agy acp)",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.0.0"
+  },
+  "devDependencies": {
+    "@ai-sdk/provider": "^3.0.0",
+    "@opencode/plugin": "^2.5.1",
+    "@types/node": "^24.0.0",
+    "bun-types": "^1.3.11",
+    "typescript": "^5.9.2"
+  }
+}
